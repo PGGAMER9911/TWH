@@ -1,0 +1,8 @@
+/vendor/
+/node_modules/
+/.env
+composer.phar
+/uploads/
+/cache/
+/assets/uploads/
+/includes/mail-config.php

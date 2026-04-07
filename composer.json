@@ -1,0 +1,9 @@
+{
+  "name": "twh/freelancing-system",
+  "description": "The Wedding House freelancing portal",
+  "type": "project",
+  "require": {
+    "php": ">=8.1",
+    "phpmailer/phpmailer": "^6.9"
+  }
+}
